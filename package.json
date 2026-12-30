@@ -40,7 +40,7 @@
   "devDependencies": {
     "autoprefixer": "^10.4.20",
     "cross-env": "^7.0.3",
-    "hugo-extended": "0.157.0",
+    "hugo-extended": "0.172.2",
     "postcss-cli": "^11.0.0",
     "rtlcss": "^4.3.0"
   },
